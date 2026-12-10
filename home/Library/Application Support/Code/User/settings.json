@@ -9,8 +9,9 @@
     "terminal.integrated.scrollback": 100000,
     "security.promptForLocalFileProtocolHandling": false,
     "chat.agentHost.devContainer.enabled": true,
-    "chat.defaultToCopilotHarness": false,
-    "chat.editor.preferCopilotHarness": false,
+    "chat.defaultToCopilotHarness": true,
+    "chat.editor.preferCopilotHarness": true,
+    "chat.permissions.default": "assisted",
     "dev.containers.defaultExtensions": [
         "ms-vscode.live-server",
         "fuadpashayev.bottom-terminal",
@@ -30,14 +31,15 @@
             "--experimental-vm-modules"
         ]
     },
-    "workbench.iconTheme": "vs-seti-folder",
+    "workbench.iconTheme": "copilot-evals-seti",
     "claudeCode.preferredLocation": "sidebar",
     "claudeCode.allowDangerouslySkipPermissions": true,
     "claudeCode.initialPermissionMode": "acceptEdits",
     "claudeCode.hideOnboarding": true,
     "chat.plugins.marketplaces": [
         "github/awesome-copilot#marketplace",
-        "guardian/agent-skills"
+        "guardian/agent-skills",
+        "https://github.com/guardian/devx-data-agent"
     ],
     "chat.agentHost.agentDebugLog.enabled": true,
     "github.copilot.chat.agentDebugLog.fileLogging.enabled": true,
@@ -50,5 +52,6 @@
         "scminput": false
     },
     "redhat.telemetry.enabled": false,
-    "chat.viewSessions.orientation": "stacked"
+    "chat.viewSessions.orientation": "stacked",
+    "copilotEvals.nodePath": "/Users/jorge_azevedo/.local/share/mise/installs/node/24.23.0/bin/node"
 }

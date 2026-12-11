@@ -12,6 +12,7 @@
     "chat.defaultToCopilotHarness": true,
     "chat.editor.preferCopilotHarness": true,
     "chat.permissions.default": "assisted",
+    "chat.copilot.programmaticToolCalling.enabled": true,
     "dev.containers.defaultExtensions": [
         "ms-vscode.live-server",
         "fuadpashayev.bottom-terminal",

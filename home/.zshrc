@@ -34,6 +34,21 @@ serve() {
   python3 -m http.server "$port"
 }
 
+# Give the current repo a guardian/devenv devcontainer named after it, kept out
+# of git. Only the shared config is kept: VS Code would
+# otherwise ask which one to use, and it already adds the dotfiles and
+# extensions that the user config would.
+devenvgo() (
+  set -e
+  root=$(git rev-parse --show-toplevel)
+  cd "$root"
+  devenv init >/dev/null
+  sed -i '' "s/^name: \"CHANGE_ME\"/name: \"$(basename "$root")\"/" .devcontainer/devenv.yaml
+  devenv generate >/dev/null
+  rm -rf .devcontainer/user
+  echo ".devcontainer/" >> "$(git rev-parse --git-path info/exclude)"
+)
+
 # Shell on an EC2 instance by id: sshi <instance-id> [profile]
 # Replaces the deprecated guardian/ssm-scala `ssm ssh`; needs the
 # session-manager-plugin cask.

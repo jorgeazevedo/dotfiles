@@ -1,9 +1,9 @@
 [tools]
 aws-cli = 'latest'
-java = '21'
+java = 'corretto-21'
 node = '24'
 python = 'latest'
 uv = 'latest'
 apm = '0.32.0'
 "github:guardian/devenv" = "latest"
-"github:github/copilot-cli" = "latest"
+copilot-cli = "1.0.127"

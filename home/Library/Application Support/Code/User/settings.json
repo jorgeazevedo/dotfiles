@@ -54,5 +54,5 @@
     },
     "redhat.telemetry.enabled": false,
     "chat.viewSessions.orientation": "stacked",
-    "copilotEvals.nodePath": "/Users/jorge_azevedo/.local/share/mise/installs/node/24.23.0/bin/node"
+    "dev.containers.stateVolume.enabled": true
 }
